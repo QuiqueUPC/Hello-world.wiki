@@ -1,3 +1,3 @@
 lololo
 
-[primera sección](Hello)
+[primera sección](Home)
